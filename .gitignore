@@ -1,0 +1,16 @@
+# Python virtual environments
+venv/
+env/
+
+# macOS-specific file
+.DS_Store
+
+# Byte-compiled Python files
+__pycache__/
+*.py[cod]
+
+# Environment variables file (if applicable)
+.env
+
+.vscode/
+.idea/
